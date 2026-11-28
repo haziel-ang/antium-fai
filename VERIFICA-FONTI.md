@@ -30,7 +30,7 @@ Ordine del percorso. «Pagina» = sezione HTML + PDF; «Podcast» = script + mp3
 | Vallo | **fatta** | **fatto** | #199, #201, #202 |
 | Volsci, Cicerone e i culti | **fatta** | – | #203, #204 |
 | Antium guide | **fatta** | – | #211 |
-| Tomba Mulakia | prossima | **fatto** | #214 |
+| Tomba Mulakia | **fatta** | **fatto** | #214, #215 |
 | Villa imperiale | **fatta** | **fatto** | #189–#191 |
 | Teatro romano | da fare | da fare | |
 | Monumenti della città alta | da fare | – | |
@@ -68,6 +68,7 @@ Ordine del percorso. «Pagina» = sezione HTML + PDF; «Podcast» = script + mp3
   Nettuno» ora ha il testo.) Già ripristinati con nuove fonti: culti egizi, teste planetarie, strade, Caenon al Pantano, Villa Adele. Servono sulla VPS per l'OCR: alcuni contenuti tolti perché non verificabili (depositi votivi
   delle Vignacce, dettagli dello scavo 2021, culti orientali di Cacciotti) potrebbero tornare se le fonti li confermano.
 
+- Tomba Mulakia: manca il testo di Morpurgo 1944-45 (*NSc*, pp. 105-126) e la lettura di Colonna; tolti per ora Colonna, la datazione al V secolo di Morpurgo, i «letti funebri», l'origine campano-sannitica del nome. Se l'utente carica Morpurgo, si ripristina ciò che conferma.
 - Cavallo Morto: il PDF di Angle et al. 2004 in `docs/` è una scansione senza testo (dati presi dalla Treccani).
 - Santamaria Scrinari 1975 non consultabile online: le sue citazioni sono state tolte.
 - Didascalia della foto della Selciatella («Latium Vetus et Adiectum, 2016»): credito non verificato.
