@@ -68,7 +68,7 @@ Ordine del percorso. «Pagina» = sezione HTML + PDF; «Podcast» = script + mp3
   Nettuno» ora ha il testo.) Già ripristinati con nuove fonti: culti egizi, teste planetarie, strade, Caenon al Pantano, Villa Adele. Servono sulla VPS per l'OCR: alcuni contenuti tolti perché non verificabili (depositi votivi
   delle Vignacce, dettagli dello scavo 2021, culti orientali di Cacciotti) potrebbero tornare se le fonti li confermano.
 
-- Tomba Mulakia: manca il testo di Morpurgo 1944-45 (*NSc*, pp. 105-126) e la lettura di Colonna; tolti per ora Colonna, la datazione al V secolo di Morpurgo, i «letti funebri», l'origine campano-sannitica del nome. Se l'utente carica Morpurgo, si ripristina ciò che conferma.
+- Tomba Mulakia: il testo di Morpurgo 1944-45 (*NSc*, pp. 105-126) non è online; usate la sintesi del *Bull. Com.* 73 e CIL I² 3041 («Munacia»). Lettura di Colonna non trovata; tolti per ora Colonna, la datazione al V secolo di Morpurgo, i «letti funebri», l'origine campano-sannitica del nome. Se l'utente carica Morpurgo, si ripristina ciò che conferma.
 - Cavallo Morto: il PDF di Angle et al. 2004 in `docs/` è una scansione senza testo (dati presi dalla Treccani).
 - Santamaria Scrinari 1975 non consultabile online: le sue citazioni sono state tolte.
 - Didascalia della foto della Selciatella («Latium Vetus et Adiectum, 2016»): credito non verificato.

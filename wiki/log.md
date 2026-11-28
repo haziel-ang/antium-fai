@@ -160,3 +160,6 @@ gli script tranne la villa imperiale.
 ## [2026-11-28] ingest | Felici: Antium, archeologia subacquea e Vitruvio; Felici 2021-22, Il sistema portuale di Antium
 - Nuovi in `wiki/raw/`: `felici-antium-archeologia-subacquea-vitruvio.md`, `felici-2022-sistema-portuale-antium.md`. Gli altri file del lotto erano doppioni (Lombardi, Volpi, Della Torre, Colle Rotondo).
 - Felici 2022 critica la teoria del «primo porto» (Caenon letto come *cothon*); cita Brandizzi Vittucci «non senza forti perplessità». Da usare per villa imperiale e porto.
+
+## [2026-11-28] ingest | Morpurgo 1944-45: sintesi e citazioni
+- Nuovo in `wiki/raw/`: `morpurgo-1944-45-sintesi-e-citazioni.md` (Bull. Com. 73, CIL I² 3041 «Munacia», Treccani EAA «Porto d'Anzio», Ambrosini 2019, Catacomb Society). Il testo integrale di Morpurgo non è online.
