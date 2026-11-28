@@ -156,3 +156,7 @@ gli script tranne la villa imperiale.
 ## [2026-11-28] ingest | NSc 1920, Felici 1993, Soffredini 1879
 - Nuovi in `wiki/raw/`: `notizie-degli-scavi-1920.md` (annata XVII: nessuna notizia su Anzio, solo due citazioni della «ferrovia di Anzio» in scavi del suburbio romano), `felici-1993-porto-neroniano-anzio.md` (OCR di qualità bassa, da usare con controllo sulle immagini), `soffredini-storia-anzio-1879.md` (stesso testo della copia archive.org già usata).
 - Felici servirà per le sezioni su porto e villa imperiale.
+
+## [2026-11-28] ingest | Felici: Antium, archeologia subacquea e Vitruvio; Felici 2021-22, Il sistema portuale di Antium
+- Nuovi in `wiki/raw/`: `felici-antium-archeologia-subacquea-vitruvio.md`, `felici-2022-sistema-portuale-antium.md`. Gli altri file del lotto erano doppioni (Lombardi, Volpi, Della Torre, Colle Rotondo).
+- Felici 2022 critica la teoria del «primo porto» (Caenon letto come *cothon*); cita Brandizzi Vittucci «non senza forti perplessità». Da usare per villa imperiale e porto.
