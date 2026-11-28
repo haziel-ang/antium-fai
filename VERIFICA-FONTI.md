@@ -32,7 +32,7 @@ Ordine del percorso. «Pagina» = sezione HTML + PDF; «Podcast» = script + mp3
 | Antium guide | **fatta** | – | #211 |
 | Tomba Mulakia | **fatta** | **fatto** | #214, #215 |
 | Villa imperiale | **fatta** | **fatto** | #189–#191 |
-| Teatro romano | da fare | da fare | |
+| Teatro romano | **fatta** | prossimo | #217 |
 | Monumenti della città alta | da fare | – | |
 | Xystus e terme | da fare | da fare | |
 | Cisternone e Caffeaus | da fare | da fare | |
