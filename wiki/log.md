@@ -152,3 +152,7 @@ gli script tranne la villa imperiale.
 ## [2026-11-28] ingest | Lombardi 1847 (trascrizione), Volpi De Antiatibus, Della Torre 1700, Nibby Analisi, Colle Rotondo
 - Nuovi in `wiki/raw/`: `lombardi-cenni-storici-1847-{i-xv,xvi-xxx,xxxi-xlv,xlvi-lxx}.md`, `volpi-de-antiatibus-compendio-it.md`, `della-torre-monumenta-veteris-antii-1700-it.md`, `nibby-analisi-storico-topografica-1848.md` (opera intera), `colle-rotondo-campagne-lazio-sabina.md`.
 - Usati per la sezione Volsci: rilievo di Mitra trovato nella primavera del 1699 (Della Torre); Venere Genitrice e offerte, pietra a Marte Ultore (Volpi); gamba di Ercole «al naturale» (Lombardi 1847 e 1865; tolta la statua intera «del 1863», senza fonte).
+
+## [2026-11-28] ingest | NSc 1920, Felici 1993, Soffredini 1879
+- Nuovi in `wiki/raw/`: `notizie-degli-scavi-1920.md` (annata XVII: nessuna notizia su Anzio, solo due citazioni della «ferrovia di Anzio» in scavi del suburbio romano), `felici-1993-porto-neroniano-anzio.md` (OCR di qualità bassa, da usare con controllo sulle immagini), `soffredini-storia-anzio-1879.md` (stesso testo della copia archive.org già usata).
+- Felici servirà per le sezioni su porto e villa imperiale.
