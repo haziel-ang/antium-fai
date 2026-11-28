@@ -163,3 +163,6 @@ gli script tranne la villa imperiale.
 
 ## [2026-11-28] ingest | Morpurgo 1944-45: sintesi e citazioni
 - Nuovo in `wiki/raw/`: `morpurgo-1944-45-sintesi-e-citazioni.md` (Bull. Com. 73, CIL I² 3041 «Munacia», Treccani EAA «Porto d'Anzio», Ambrosini 2019, Catacomb Society). Il testo integrale di Morpurgo non è online.
+
+## [2026-11-28] ingest | Teatro romano: fonti web
+- Nuovo in `wiki/raw/`: `teatro-romano-fonti-web-2026.md` (Pro Loco 2021, Museo Civico, FAI Luoghi del Cuore, Roamin' the Empire, Princeton Encyclopedia, sintesi di Sear 2006 non letta direttamente, piste da Wikipedia).
