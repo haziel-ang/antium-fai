@@ -2,9 +2,9 @@ Benvenuti a
 [sound of camera shutter click]
 Istantàne-e di Storia: il passato, un minuto alla volta.
 [pause]
-Una gradinata di marmo, pochi spettatori scelti, e un sipario che invece di alzarsi spariva sotto terra.
+Un teatro foderato di marmo, pochi spettatori scelti, e un sipario che invece di alzarsi spariva sotto terra.
 
-[serious tone] Sul pianoro di Santa Teresa, ad Anzio, dove era nata la città più antica, alla fine degli anni Venti del Novecento si costruiscono case. Nel millenovecentoventotto vengono fuori frammenti di cornici e di fregi. Poi i resti di un grande monumento romano. È un teatro.
+[serious tone] Sul pianoro di Santa Teresa, ad Anzio, dove era nata la città più antica, alla fine degli anni Venti del Novecento i terreni si dividono in lotti da costruire. Nel millenovecentoventotto vengono fuori due pezzi di cornicione e uno di fregio. Poi i resti di un grande monumento romano. È un teatro.
 [short pause]
 Lo scavano, scrive l'archeologo Alessandro Jaia, «fuori da ogni controllo».
 
@@ -24,6 +24,6 @@ Sotto il teatro c'era anche un'opera che nessuno spettatore vedeva. Dalla gradin
 [awe] Uno di quei pozzi l'hanno scavato fino all'acqua. Trentadue metri: quanto un palazzo di dieci piani, ma verso il basso.
 [long pause]
 
-Poi il teatro fu abbandonato. Tra il quinto e il sesto secolo, nei corridoi a volta da cui un tempo uscivano gli spettatori, si accesero almeno tre fornaci, per cuocere oggetti di terracotta. Dove si recitava, adesso si cuoceva l'argilla.
+Poi il teatro fu abbandonato. Tra il quinto e il sesto secolo, nei corridoi a volta del teatro, si accesero almeno tre fornaci, per cuocere oggetti di terracotta. Dove si recitava, adesso si cuoceva l'argilla.
 [pause]
 Questo podcast è una produzione del Gruppo FAI Anzio-Nettuno. A cura di Riccardo Pau.

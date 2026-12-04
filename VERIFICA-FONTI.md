@@ -32,7 +32,7 @@ Ordine del percorso. «Pagina» = sezione HTML + PDF; «Podcast» = script + mp3
 | Antium guide | **fatta** | – | #211 |
 | Tomba Mulakia | **fatta** | **fatto** | #214, #215 |
 | Villa imperiale | **fatta** | **fatto** | #189–#191 |
-| Teatro romano | **fatta** | prossimo | #217 |
+| Teatro romano | **fatta** | script verificato il 04/12/2026 (Lugli 1940 dal Drive dell'utente, Jaia 2010, Jaia-Di Mario 2009, scheda del Museo Civico, Pro Loco, Orazio, Ovidio); audio da rifare dopo l'ok | #217 |
 | Monumenti della città alta | da fare | – | |
 | Xystus e terme | da fare | da fare | |
 | Cisternone e Caffeaus | da fare | da fare | |
@@ -61,6 +61,8 @@ Ordine del percorso. «Pagina» = sezione HTML + PDF; «Podcast» = script + mp3
 - Catalogo generale dei Beni Culturali (catalogo.beniculturali.it): rilievo di Mitra da Anzio, Verona
 
 ## Punti aperti
+
+- `sezioni/teatro-romano.html`: il box «La ripicca del monsignore» compare due volte di seguito (trovato il 04/12/2026), da sistemare insieme al PDF.
 
 - **Quattro studi in `wiki/raw/` sono scansioni senza testo** (i PDF originali sono sul computer
   dell'utente, non sulla VPS): Angle et al. 2004 (Cavallo Morto), Abbondanzieri et al. (*Lazio e Sabina* 13,
